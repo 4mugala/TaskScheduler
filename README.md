@@ -1,6 +1,6 @@
 # Task Scheduler
 ## Syntax n:n:n
-### Mini Seconds
+### Miliseconds
 
 `:.n`
 
